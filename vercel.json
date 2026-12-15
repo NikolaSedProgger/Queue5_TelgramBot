@@ -3,10 +3,7 @@
   "functions": {
     "api/index.py": {
       "maxDuration": 30,
-      "includeFiles": [
-        "admins.json",
-        "sql/schema.sql"
-      ]
+      "includeFiles": "{admins.json,sql/schema.sql}"
     }
   },
   "crons": [
